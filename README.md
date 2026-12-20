@@ -35,14 +35,14 @@ Study windows are January–September 2017 and January–September 2019. These w
 | `01_Ingestion_and_CRS.ipynb` | Out-of-core DuckDB ingestion of the 78 weekly files, NAICS filtering to consumer sectors, ZIP and block-group code normalisation, CRS checks and distortion calculation |
 | `02_Cleaning_and_Spatial_Join.ipynb` | Survivor and closure cohorts, placeholder-date handling, recovery ratio, Census spatial join and vintage cross-check |
 | `03_NonSpatial_EDA_and_Feedback.ipynb` | Outlier review, de-stacking of 279 duplicate strip-mall pins, sector and income tests (Kruskal–Wallis, Spearman) |
-| `04_Spatial_Modeling_and_Hotspots.ipynb` | Moran's I and local clusters, OLS, detrended variogram (682 m residual range), geographically weighted regression, 700 m kernel density hotspots, corridor ranking |
+| `04_Spatial_Modeling_and_Hotspots.ipynb` | Moran's I with 999-permutation inference, OLS with standard errors clustered by block group, detrended variogram (682 m residual range), geographically weighted regression, 700 m kernel density hotspots, corridor ranking |
 | `05_StressTest_and_Policy_Recommendations.ipynb` | Closure stress test, grant alternatives, two-tier corridor selection and sensitivity checks |
 
 ## Selected figures
 
 | Spatial clustering | Survivorship stress test |
 |---|---|
-| ![Moran's I and clusters](outputs/figures/04b_moran_and_spatial_clusters_h1.png) | ![Stress test](outputs/figures/05a_survivorship_stress_test.png) |
+| ![Local recovery clusters](outputs/figures/04a_visual_clusters_preview.png) | ![Stress test](outputs/figures/05a_survivorship_stress_test.png) |
 
 ## How to run
 

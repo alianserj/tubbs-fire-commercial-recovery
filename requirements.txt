@@ -1,0 +1,12 @@
+# Tested with Python 3.10
+duckdb
+geopandas
+matplotlib
+mgwr
+numpy
+pandas
+pyarrow
+scipy
+seaborn
+shapely
+statsmodels
