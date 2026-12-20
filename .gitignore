@@ -1,0 +1,35 @@
+# Secrets: never commit
+*key*.txt
+.env
+*.env
+
+# Data: Advan is licensed; public data is large. See data/README.md
+data/*
+!data/README.md
+*.zip
+*.parquet
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.shp.xml
+
+# Intermediate outputs (rebuilt by the notebooks)
+outputs/intermediate/*
+# Uncomment only after checking your Advan data agreement:
+# !outputs/intermediate/part4_corridor_priority_ranking.csv
+# !outputs/intermediate/part5_final_grant_priority_corridors.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Exports and OS files
+*.pdf
+.DS_Store
+Thumbs.db
+desktop.ini
